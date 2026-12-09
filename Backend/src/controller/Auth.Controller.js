@@ -1,9 +1,12 @@
-import { registrUser,loginUser,getUser } from "../services/Auth.service.js";
+import { registrUser,loginUser,getUser } from "../services/auth.service.js";
 
 
 export const register = async (req,res)=>{
     try{
         const user = await registrUser(req.body)
+        return res.status(201).json({
+            message:"User registered successfully",
+        })
     }catch(error){
         res.status(500).json({
             message: error.message
