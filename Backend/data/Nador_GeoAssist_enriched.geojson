@@ -1,0 +1,2373 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.918336,
+              35.216535
+            ],
+            [
+              -2.915709,
+              35.214434
+            ],
+            [
+              -2.914712,
+              35.21306
+            ],
+            [
+              -2.914324,
+              35.211089
+            ],
+            [
+              -2.914731,
+              35.208437
+            ],
+            [
+              -2.918328,
+              35.204697
+            ],
+            [
+              -2.916812,
+              35.20356
+            ],
+            [
+              -2.916622,
+              35.203607
+            ],
+            [
+              -2.916359,
+              35.203605
+            ],
+            [
+              -2.91619,
+              35.203555
+            ],
+            [
+              -2.915885,
+              35.203639
+            ],
+            [
+              -2.91539,
+              35.20345
+            ],
+            [
+              -2.915075,
+              35.20353
+            ],
+            [
+              -2.914923,
+              35.203378
+            ],
+            [
+              -2.914861,
+              35.203378
+            ],
+            [
+              -2.914862,
+              35.20342
+            ],
+            [
+              -2.913019,
+              35.203808
+            ],
+            [
+              -2.912598,
+              35.204523
+            ],
+            [
+              -2.912795,
+              35.204966
+            ],
+            [
+              -2.911995,
+              35.205613
+            ],
+            [
+              -2.91111,
+              35.2057
+            ],
+            [
+              -2.911424,
+              35.208315
+            ],
+            [
+              -2.911583,
+              35.210622
+            ],
+            [
+              -2.911289,
+              35.210744
+            ],
+            [
+              -2.91052,
+              35.210799
+            ],
+            [
+              -2.910035,
+              35.210667
+            ],
+            [
+              -2.908176,
+              35.20906
+            ],
+            [
+              -2.90627,
+              35.207712
+            ],
+            [
+              -2.906308,
+              35.207622
+            ],
+            [
+              -2.904575,
+              35.206503
+            ],
+            [
+              -2.904542,
+              35.206548
+            ],
+            [
+              -2.904102,
+              35.206241
+            ],
+            [
+              -2.903929,
+              35.206256
+            ],
+            [
+              -2.901125,
+              35.207758
+            ],
+            [
+              -2.899895,
+              35.208828
+            ],
+            [
+              -2.89901,
+              35.210155
+            ],
+            [
+              -2.898849,
+              35.212283
+            ],
+            [
+              -2.898943,
+              35.213332
+            ],
+            [
+              -2.899289,
+              35.214287
+            ],
+            [
+              -2.900411,
+              35.215207
+            ],
+            [
+              -2.901107,
+              35.215562
+            ],
+            [
+              -2.901764,
+              35.215757
+            ],
+            [
+              -2.90369,
+              35.21626
+            ],
+            [
+              -2.905141,
+              35.216307
+            ],
+            [
+              -2.905217,
+              35.216451
+            ],
+            [
+              -2.904142,
+              35.216884
+            ],
+            [
+              -2.904285,
+              35.217161
+            ],
+            [
+              -2.904437,
+              35.217337
+            ],
+            [
+              -2.904628,
+              35.217395
+            ],
+            [
+              -2.905245,
+              35.217515
+            ],
+            [
+              -2.905454,
+              35.217739
+            ],
+            [
+              -2.905637,
+              35.218193
+            ],
+            [
+              -2.906031,
+              35.21807
+            ],
+            [
+              -2.906236,
+              35.217675
+            ],
+            [
+              -2.906615,
+              35.217393
+            ],
+            [
+              -2.907199,
+              35.217283
+            ],
+            [
+              -2.90763,
+              35.217407
+            ],
+            [
+              -2.907626,
+              35.217554
+            ],
+            [
+              -2.908233,
+              35.217506
+            ],
+            [
+              -2.911638,
+              35.218824
+            ],
+            [
+              -2.914976,
+              35.21789
+            ],
+            [
+              -2.915432,
+              35.217513
+            ],
+            [
+              -2.915982,
+              35.217297
+            ],
+            [
+              -2.916744,
+              35.217142
+            ],
+            [
+              -2.918336,
+              35.216535
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-001",
+        "name_fr": "Atalayoun",
+        "name_ar": "أطاليون",
+        "original_name_fr": "Atalayoun",
+        "category": "area",
+        "name_verification": "low",
+        "name_note": "Arabic rendering is a transliteration; confirm locally.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [],
+        "anchor_lon": -2.9066678,
+        "anchor_lat": 35.211686,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "id": "atalayoun",
+      "bbox": [
+        -2.918336,
+        35.203378,
+        -2.898849,
+        35.218824
+      ]
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.958464,
+              35.16818
+            ],
+            [
+              -2.958179,
+              35.16712
+            ],
+            [
+              -2.956764,
+              35.164833
+            ],
+            [
+              -2.956609,
+              35.164867
+            ],
+            [
+              -2.956302,
+              35.164959
+            ],
+            [
+              -2.951465,
+              35.166381
+            ],
+            [
+              -2.950841,
+              35.166339
+            ],
+            [
+              -2.950191,
+              35.16645
+            ],
+            [
+              -2.943906,
+              35.168551
+            ],
+            [
+              -2.946286,
+              35.171862
+            ],
+            [
+              -2.946505,
+              35.174322
+            ],
+            [
+              -2.944891,
+              35.178077
+            ],
+            [
+              -2.94379,
+              35.179372
+            ],
+            [
+              -2.944137,
+              35.180109
+            ],
+            [
+              -2.945397,
+              35.181657
+            ],
+            [
+              -2.945997,
+              35.184441
+            ],
+            [
+              -2.945841,
+              35.18507
+            ],
+            [
+              -2.946014,
+              35.186453
+            ],
+            [
+              -2.947124,
+              35.1875
+            ],
+            [
+              -2.948976,
+              35.188505
+            ],
+            [
+              -2.952228,
+              35.192187
+            ],
+            [
+              -2.95325,
+              35.192905
+            ],
+            [
+              -2.955124,
+              35.192488
+            ],
+            [
+              -2.955437,
+              35.191902
+            ],
+            [
+              -2.959478,
+              35.190631
+            ],
+            [
+              -2.960505,
+              35.191065
+            ],
+            [
+              -2.962679,
+              35.187035
+            ],
+            [
+              -2.961608,
+              35.186515
+            ],
+            [
+              -2.960297,
+              35.185377
+            ],
+            [
+              -2.958848,
+              35.183047
+            ],
+            [
+              -2.95785,
+              35.182319
+            ],
+            [
+              -2.95749,
+              35.181467
+            ],
+            [
+              -2.957513,
+              35.180546
+            ],
+            [
+              -2.957222,
+              35.180242
+            ],
+            [
+              -2.9573,
+              35.179871
+            ],
+            [
+              -2.956608,
+              35.178425
+            ],
+            [
+              -2.956763,
+              35.177931
+            ],
+            [
+              -2.957009,
+              35.177542
+            ],
+            [
+              -2.956861,
+              35.177232
+            ],
+            [
+              -2.956194,
+              35.177007
+            ],
+            [
+              -2.955881,
+              35.176747
+            ],
+            [
+              -2.956101,
+              35.175744
+            ],
+            [
+              -2.957222,
+              35.174321
+            ],
+            [
+              -2.957601,
+              35.172902
+            ],
+            [
+              -2.95714,
+              35.17197
+            ],
+            [
+              -2.957474,
+              35.170732
+            ],
+            [
+              -2.958431,
+              35.170264
+            ],
+            [
+              -2.958275,
+              35.16931
+            ],
+            [
+              -2.958464,
+              35.16818
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-002",
+        "name_fr": "Ouled Boutaib",
+        "name_ar": "أولاد بوطيب",
+        "original_name_fr": "Oulad boutayeb",
+        "category": "neighborhood",
+        "name_verification": "medium",
+        "name_note": "Normalized spelling; local sources also use Oulad Boutayeb.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9505136,
+        "anchor_lat": 35.1788985,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.962679,
+        35.164833,
+        -2.94379,
+        35.192905
+      ],
+      "id": "ouled-boutaib"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.913195,
+              35.167074
+            ],
+            [
+              -2.913897,
+              35.166838
+            ],
+            [
+              -2.914375,
+              35.166671
+            ],
+            [
+              -2.915888,
+              35.166094
+            ],
+            [
+              -2.920261,
+              35.164082
+            ],
+            [
+              -2.925637,
+              35.161554
+            ],
+            [
+              -2.930751,
+              35.160767
+            ],
+            [
+              -2.921631,
+              35.130976
+            ],
+            [
+              -2.918359,
+              35.135398
+            ],
+            [
+              -2.911577,
+              35.139106
+            ],
+            [
+              -2.900602,
+              35.14619
+            ],
+            [
+              -2.903192,
+              35.150104
+            ],
+            [
+              -2.903724,
+              35.150897
+            ],
+            [
+              -2.903981,
+              35.151846
+            ],
+            [
+              -2.903579,
+              35.152347
+            ],
+            [
+              -2.903675,
+              35.152877
+            ],
+            [
+              -2.903965,
+              35.153382
+            ],
+            [
+              -2.904698,
+              35.153746
+            ],
+            [
+              -2.90538,
+              35.154252
+            ],
+            [
+              -2.907043,
+              35.154206
+            ],
+            [
+              -2.907327,
+              35.156778
+            ],
+            [
+              -2.907262,
+              35.157662
+            ],
+            [
+              -2.906714,
+              35.158126
+            ],
+            [
+              -2.906508,
+              35.158775
+            ],
+            [
+              -2.90667,
+              35.160026
+            ],
+            [
+              -2.906884,
+              35.16072
+            ],
+            [
+              -2.907293,
+              35.161103
+            ],
+            [
+              -2.908538,
+              35.161869
+            ],
+            [
+              -2.909628,
+              35.162847
+            ],
+            [
+              -2.913195,
+              35.167074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-003",
+        "name_fr": "El Matar",
+        "name_ar": "حي المطار",
+        "original_name_fr": "Al matar",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Name corroborated by Nador neighborhood/postal listings.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9143923,
+        "anchor_lat": 35.148147,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.930751,
+        35.130976,
+        -2.900602,
+        35.167074
+      ],
+      "id": "el-matar"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.934389,
+              35.174045
+            ],
+            [
+              -2.94125,
+              35.169453
+            ],
+            [
+              -2.936211,
+              35.167131
+            ],
+            [
+              -2.932577,
+              35.167731
+            ],
+            [
+              -2.933342,
+              35.170165
+            ],
+            [
+              -2.934389,
+              35.174045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-004",
+        "name_fr": "Ouled Mimoun",
+        "name_ar": "أولاد ميمون",
+        "original_name_fr": "Oulad mimoun",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Name corroborated by local neighborhood listings.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9355765,
+        "anchor_lat": 35.172105,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.94125,
+        35.167131,
+        -2.932577,
+        35.174045
+      ],
+      "id": "ouled-mimoun"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.943792,
+              35.17937
+            ],
+            [
+              -2.94491,
+              35.178035
+            ],
+            [
+              -2.945448,
+              35.176782
+            ],
+            [
+              -2.946488,
+              35.174361
+            ],
+            [
+              -2.946268,
+              35.171836
+            ],
+            [
+              -2.944072,
+              35.168794
+            ],
+            [
+              -2.94389,
+              35.168567
+            ],
+            [
+              -2.942389,
+              35.169134
+            ],
+            [
+              -2.940779,
+              35.17026
+            ],
+            [
+              -2.937681,
+              35.172337
+            ],
+            [
+              -2.937717,
+              35.174323
+            ],
+            [
+              -2.943792,
+              35.17937
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-005",
+        "name_fr": "Ichoumay",
+        "name_ar": "إيشوماي",
+        "original_name_fr": "ichomay",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Corrected Latin spelling from local listings.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9420486,
+        "anchor_lat": 35.17333,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.946488,
+        35.168567,
+        -2.937681,
+        35.17937
+      ],
+      "id": "ichoumay"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.937673,
+              35.172341
+            ],
+            [
+              -2.934449,
+              35.174415
+            ],
+            [
+              -2.932902,
+              35.175485
+            ],
+            [
+              -2.928659,
+              35.179624
+            ],
+            [
+              -2.928467,
+              35.181378
+            ],
+            [
+              -2.928356,
+              35.184645
+            ],
+            [
+              -2.92834,
+              35.185989
+            ],
+            [
+              -2.92874,
+              35.186993
+            ],
+            [
+              -2.930402,
+              35.18881
+            ],
+            [
+              -2.932231,
+              35.188591
+            ],
+            [
+              -2.934598,
+              35.187302
+            ],
+            [
+              -2.938237,
+              35.185014
+            ],
+            [
+              -2.945999,
+              35.186457
+            ],
+            [
+              -2.945853,
+              35.18502
+            ],
+            [
+              -2.945992,
+              35.18444
+            ],
+            [
+              -2.945404,
+              35.181688
+            ],
+            [
+              -2.94413,
+              35.180156
+            ],
+            [
+              -2.943736,
+              35.17937
+            ],
+            [
+              -2.943392,
+              35.179037
+            ],
+            [
+              -2.937684,
+              35.174314
+            ],
+            [
+              -2.93768,
+              35.174152
+            ],
+            [
+              -2.937673,
+              35.172341
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-006",
+        "name_fr": "Igounaf",
+        "name_ar": "إكوناف",
+        "original_name_fr": "Egonaf",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Normalized Latin spelling from local listings.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://tmazight.com/2/اسماء-احياء-الناظور"
+        ],
+        "anchor_lon": -2.936586,
+        "anchor_lat": 35.180767,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.945999,
+        35.172341,
+        -2.92834,
+        35.18881
+      ],
+      "id": "igounaf"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.93417,
+              35.174176
+            ],
+            [
+              -2.933173,
+              35.170304
+            ],
+            [
+              -2.933157,
+              35.170246
+            ],
+            [
+              -2.929756,
+              35.170898
+            ],
+            [
+              -2.92688,
+              35.176789
+            ],
+            [
+              -2.921565,
+              35.178962
+            ],
+            [
+              -2.925054,
+              35.18435
+            ],
+            [
+              -2.926985,
+              35.185648
+            ],
+            [
+              -2.928323,
+              35.185869
+            ],
+            [
+              -2.928361,
+              35.183378
+            ],
+            [
+              -2.928644,
+              35.179648
+            ],
+            [
+              -2.928867,
+              35.179394
+            ],
+            [
+              -2.93417,
+              35.174176
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-007",
+        "name_fr": "Centre-ville",
+        "name_ar": "وسط المدينة",
+        "original_name_fr": "Center",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "French spelling corrected; local sources identify Nador centre-ville.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9273164,
+        "anchor_lat": 35.1778755,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.93417,
+        35.170246,
+        -2.921565,
+        35.185648
+      ],
+      "id": "centre-ville"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.929708,
+              35.170934
+            ],
+            [
+              -2.919373,
+              35.175843
+            ],
+            [
+              -2.921546,
+              35.178977
+            ],
+            [
+              -2.926865,
+              35.176782
+            ],
+            [
+              -2.929708,
+              35.170934
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-008",
+        "name_fr": "Quartier administratif",
+        "name_ar": "الحي الإداري",
+        "original_name_fr": "Administrative District",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Standard French name and Arabic equivalent corroborated by local listing.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/",
+          "https://tmazight.com/2/اسماء-احياء-الناظور"
+        ],
+        "anchor_lon": -2.9265276,
+        "anchor_lat": 35.1733885,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.929708,
+        35.170934,
+        -2.919373,
+        35.178977
+      ],
+      "id": "quartier-administratif"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.91323,
+              35.167102
+            ],
+            [
+              -2.919204,
+              35.17573
+            ],
+            [
+              -2.929731,
+              35.170839
+            ],
+            [
+              -2.933149,
+              35.17024
+            ],
+            [
+              -2.930757,
+              35.160792
+            ],
+            [
+              -2.92565,
+              35.161563
+            ],
+            [
+              -2.91323,
+              35.167102
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-009",
+        "name_fr": "El Kindi",
+        "name_ar": "حي الكندي",
+        "original_name_fr": "Al kindi",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Normalized Latin spelling; Arabic name corroborated by local listing.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/",
+          "https://tmazight.com/2/اسماء-احياء-الناظور"
+        ],
+        "anchor_lon": -2.9235341,
+        "anchor_lat": 35.168671,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.933149,
+        35.160792,
+        -2.91323,
+        35.17573
+      ],
+      "id": "el-kindi"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.941635,
+              35.169173
+            ],
+            [
+              -2.956657,
+              35.164115
+            ],
+            [
+              -2.9572,
+              35.163533
+            ],
+            [
+              -2.957212,
+              35.162735
+            ],
+            [
+              -2.955945,
+              35.161649
+            ],
+            [
+              -2.954748,
+              35.159907
+            ],
+            [
+              -2.954132,
+              35.159487
+            ],
+            [
+              -2.952138,
+              35.158964
+            ],
+            [
+              -2.951295,
+              35.159103
+            ],
+            [
+              -2.949946,
+              35.158532
+            ],
+            [
+              -2.949655,
+              35.158054
+            ],
+            [
+              -2.948843,
+              35.157767
+            ],
+            [
+              -2.948218,
+              35.157165
+            ],
+            [
+              -2.947818,
+              35.15704
+            ],
+            [
+              -2.947506,
+              35.157053
+            ],
+            [
+              -2.947091,
+              35.156915
+            ],
+            [
+              -2.946501,
+              35.156462
+            ],
+            [
+              -2.945993,
+              35.156153
+            ],
+            [
+              -2.945318,
+              35.155782
+            ],
+            [
+              -2.944899,
+              35.155746
+            ],
+            [
+              -2.944529,
+              35.155824
+            ],
+            [
+              -2.944165,
+              35.156106
+            ],
+            [
+              -2.94404,
+              35.156367
+            ],
+            [
+              -2.943929,
+              35.156413
+            ],
+            [
+              -2.943589,
+              35.15651
+            ],
+            [
+              -2.944408,
+              35.152966
+            ],
+            [
+              -2.948001,
+              35.150562
+            ],
+            [
+              -2.946531,
+              35.149187
+            ],
+            [
+              -2.948361,
+              35.145232
+            ],
+            [
+              -2.946198,
+              35.14181
+            ],
+            [
+              -2.939381,
+              35.140657
+            ],
+            [
+              -2.938832,
+              35.141225
+            ],
+            [
+              -2.927294,
+              35.148654
+            ],
+            [
+              -2.930631,
+              35.159923
+            ],
+            [
+              -2.931428,
+              35.163181
+            ],
+            [
+              -2.931893,
+              35.165404
+            ],
+            [
+              -2.932562,
+              35.167738
+            ],
+            [
+              -2.936177,
+              35.167096
+            ],
+            [
+              -2.941325,
+              35.169428
+            ],
+            [
+              -2.941325,
+              35.169428
+            ],
+            [
+              -2.941635,
+              35.169173
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-010",
+        "name_fr": "Aarid",
+        "name_ar": "عاريض",
+        "original_name_fr": "arrid",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Normalized transliteration; local sources use Aarid/عاريض.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9365346,
+        "anchor_lat": 35.154356,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.957212,
+        35.140657,
+        -2.927294,
+        35.169428
+      ],
+      "id": "aarid"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.927258,
+              35.148503
+            ],
+            [
+              -2.938676,
+              35.141204
+            ],
+            [
+              -2.93722,
+              35.13632
+            ],
+            [
+              -2.932982,
+              35.137207
+            ],
+            [
+              -2.929464,
+              35.123535
+            ],
+            [
+              -2.92795,
+              35.125274
+            ],
+            [
+              -2.923957,
+              35.123896
+            ],
+            [
+              -2.921678,
+              35.130964
+            ],
+            [
+              -2.927258,
+              35.148503
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "code": "NDR-AREA-011",
+        "name_fr": "Taouima",
+        "name_ar": "تاويمة",
+        "original_name_fr": "taouima",
+        "category": "neighborhood",
+        "name_verification": "high",
+        "name_note": "Name corroborated by local neighborhood listings.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://www.nadorcity.com/هذه-لائحة-الأحياء-التي-ستشمل-أشغال-تهيئة-الشوارع-بالناظور_a142523.html",
+          "https://thawmat.com/2/اسماء-احياء-الناظور"
+        ],
+        "anchor_lon": -2.9272973,
+        "anchor_lat": 35.133642,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "bbox": [
+        -2.938676,
+        35.123535,
+        -2.921678,
+        35.148503
+      ],
+      "id": "taouima"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "NDR-AREA-012",
+        "name_fr": "Tirakaâ",
+        "name_ar": "ترقاع",
+        "original_name_fr": "Tircae",
+        "category": "neighborhood",
+        "name_verification": "medium",
+        "name_note": "Local listings use Tirakaâ/Tircaâ; spelling should be confirmed with local signage.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [
+          "https://thawmat.wordpress.com/2009/03/23/رموز-بريدية-جديدة-خاصة-بأحياء-مدينة-الناظور/"
+        ],
+        "anchor_lon": -2.9373613,
+        "anchor_lat": 35.195789,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.926251,
+              35.199433
+            ],
+            [
+              -2.926834,
+              35.200232
+            ],
+            [
+              -2.927546,
+              35.200365
+            ],
+            [
+              -2.92812,
+              35.200297
+            ],
+            [
+              -2.928539,
+              35.200699
+            ],
+            [
+              -2.928704,
+              35.201109
+            ],
+            [
+              -2.928606,
+              35.201219
+            ],
+            [
+              -2.928593,
+              35.201288
+            ],
+            [
+              -2.928975,
+              35.201634
+            ],
+            [
+              -2.928945,
+              35.201875
+            ],
+            [
+              -2.928791,
+              35.202159
+            ],
+            [
+              -2.928754,
+              35.202374
+            ],
+            [
+              -2.92853,
+              35.202424
+            ],
+            [
+              -2.928437,
+              35.202462
+            ],
+            [
+              -2.928422,
+              35.202516
+            ],
+            [
+              -2.928831,
+              35.203042
+            ],
+            [
+              -2.929406,
+              35.205356
+            ],
+            [
+              -2.929897,
+              35.206588
+            ],
+            [
+              -2.932551,
+              35.205764
+            ],
+            [
+              -2.932567,
+              35.205576
+            ],
+            [
+              -2.933748,
+              35.204903
+            ],
+            [
+              -2.935154,
+              35.204604
+            ],
+            [
+              -2.953093,
+              35.192875
+            ],
+            [
+              -2.952064,
+              35.192136
+            ],
+            [
+              -2.948916,
+              35.188472
+            ],
+            [
+              -2.947081,
+              35.187493
+            ],
+            [
+              -2.946038,
+              35.186494
+            ],
+            [
+              -2.938274,
+              35.18505
+            ],
+            [
+              -2.932264,
+              35.188616
+            ],
+            [
+              -2.930423,
+              35.188825
+            ],
+            [
+              -2.930437,
+              35.189118
+            ],
+            [
+              -2.931183,
+              35.190826
+            ],
+            [
+              -2.931329,
+              35.191196
+            ],
+            [
+              -2.931225,
+              35.191316
+            ],
+            [
+              -2.92752,
+              35.190011
+            ],
+            [
+              -2.926185,
+              35.189777
+            ],
+            [
+              -2.924658,
+              35.190039
+            ],
+            [
+              -2.924762,
+              35.190579
+            ],
+            [
+              -2.925089,
+              35.191157
+            ],
+            [
+              -2.925125,
+              35.191497
+            ],
+            [
+              -2.925515,
+              35.191868
+            ],
+            [
+              -2.925461,
+              35.192061
+            ],
+            [
+              -2.925624,
+              35.192321
+            ],
+            [
+              -2.925759,
+              35.192753
+            ],
+            [
+              -2.925995,
+              35.192964
+            ],
+            [
+              -2.925914,
+              35.193097
+            ],
+            [
+              -2.925826,
+              35.19321
+            ],
+            [
+              -2.925739,
+              35.193569
+            ],
+            [
+              -2.925687,
+              35.193784
+            ],
+            [
+              -2.925629,
+              35.193838
+            ],
+            [
+              -2.92557,
+              35.194023
+            ],
+            [
+              -2.925455,
+              35.194094
+            ],
+            [
+              -2.925252,
+              35.194246
+            ],
+            [
+              -2.925092,
+              35.194602
+            ],
+            [
+              -2.925071,
+              35.194967
+            ],
+            [
+              -2.925347,
+              35.195305
+            ],
+            [
+              -2.92542,
+              35.195728
+            ],
+            [
+              -2.925652,
+              35.196075
+            ],
+            [
+              -2.925667,
+              35.196175
+            ],
+            [
+              -2.925933,
+              35.195737
+            ],
+            [
+              -2.92624,
+              35.195841
+            ],
+            [
+              -2.926278,
+              35.196321
+            ],
+            [
+              -2.925923,
+              35.19663
+            ],
+            [
+              -2.925841,
+              35.197219
+            ],
+            [
+              -2.925545,
+              35.197877
+            ],
+            [
+              -2.926251,
+              35.199433
+            ]
+          ]
+        ]
+      },
+      "id": "tiraka"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "NDR-AREA-013",
+        "name_fr": "Corniche",
+        "name_ar": "الكورنيش",
+        "original_name_fr": "Cornich",
+        "category": "area",
+        "name_verification": "low",
+        "name_note": "French spelling corrected; whether this polygon is a named neighborhood or only the waterfront strip is unverified.",
+        "boundary_status": "unverified",
+        "boundary_method": "source_geometry_method_unknown",
+        "source": "User-supplied Nador(2).geojson",
+        "source_refs": [],
+        "anchor_lon": -2.915287,
+        "anchor_lat": 35.172191,
+        "anchor_method": "representative_point",
+        "anchor_source": "computed_from_feature_geometry",
+        "anchor_note": "Point guaranteed to lie inside this feature; not an official address or entrance."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.931324,
+              35.191201
+            ],
+            [
+              -2.93032,
+              35.188879
+            ],
+            [
+              -2.929627,
+              35.18803
+            ],
+            [
+              -2.928695,
+              35.187029
+            ],
+            [
+              -2.928313,
+              35.185893
+            ],
+            [
+              -2.927027,
+              35.185649
+            ],
+            [
+              -2.924953,
+              35.184331
+            ],
+            [
+              -2.91303,
+              35.166967
+            ],
+            [
+              -2.909588,
+              35.162793
+            ],
+            [
+              -2.908561,
+              35.161885
+            ],
+            [
+              -2.907243,
+              35.161085
+            ],
+            [
+              -2.906886,
+              35.160737
+            ],
+            [
+              -2.906494,
+              35.158902
+            ],
+            [
+              -2.906684,
+              35.158126
+            ],
+            [
+              -2.907233,
+              35.15761
+            ],
+            [
+              -2.90729,
+              35.156778
+            ],
+            [
+              -2.907007,
+              35.154152
+            ],
+            [
+              -2.905332,
+              35.154243
+            ],
+            [
+              -2.904622,
+              35.153738
+            ],
+            [
+              -2.903904,
+              35.153378
+            ],
+            [
+              -2.903446,
+              35.152955
+            ],
+            [
+              -2.903052,
+              35.152463
+            ],
+            [
+              -2.901915,
+              35.152441
+            ],
+            [
+              -2.901547,
+              35.153056
+            ],
+            [
+              -2.901915,
+              35.155018
+            ],
+            [
+              -2.901515,
+              35.156262
+            ],
+            [
+              -2.901939,
+              35.158267
+            ],
+            [
+              -2.902707,
+              35.159091
+            ],
+            [
+              -2.904788,
+              35.158764
+            ],
+            [
+              -2.904852,
+              35.158999
+            ],
+            [
+              -2.903683,
+              35.160347
+            ],
+            [
+              -2.904019,
+              35.161106
+            ],
+            [
+              -2.904611,
+              35.161482
+            ],
+            [
+              -2.90484,
+              35.161519
+            ],
+            [
+              -2.905087,
+              35.161511
+            ],
+            [
+              -2.905306,
+              35.161784
+            ],
+            [
+              -2.905308,
+              35.161848
+            ],
+            [
+              -2.905157,
+              35.162153
+            ],
+            [
+              -2.905307,
+              35.162474
+            ],
+            [
+              -2.905558,
+              35.16276
+            ],
+            [
+              -2.905564,
+              35.162823
+            ],
+            [
+              -2.905438,
+              35.162937
+            ],
+            [
+              -2.905347,
+              35.162935
+            ],
+            [
+              -2.905285,
+              35.162898
+            ],
+            [
+              -2.905015,
+              35.1626
+            ],
+            [
+              -2.904722,
+              35.162225
+            ],
+            [
+              -2.904666,
+              35.162191
+            ],
+            [
+              -2.904599,
+              35.162189
+            ],
+            [
+              -2.904602,
+              35.162268
+            ],
+            [
+              -2.904944,
+              35.162743
+            ],
+            [
+              -2.905578,
+              35.163271
+            ],
+            [
+              -2.905682,
+              35.163257
+            ],
+            [
+              -2.9075,
+              35.161498
+            ],
+            [
+              -2.908115,
+              35.16188
+            ],
+            [
+              -2.906438,
+              35.163459
+            ],
+            [
+              -2.907029,
+              35.165036
+            ],
+            [
+              -2.907141,
+              35.165073
+            ],
+            [
+              -2.906998,
+              35.164382
+            ],
+            [
+              -2.907954,
+              35.164144
+            ],
+            [
+              -2.909152,
+              35.164421
+            ],
+            [
+              -2.910423,
+              35.165529
+            ],
+            [
+              -2.910947,
+              35.166556
+            ],
+            [
+              -2.910044,
+              35.167012
+            ],
+            [
+              -2.910072,
+              35.167039
+            ],
+            [
+              -2.910976,
+              35.166642
+            ],
+            [
+              -2.912897,
+              35.168579
+            ],
+            [
+              -2.913378,
+              35.1693
+            ],
+            [
+              -2.913738,
+              35.170133
+            ],
+            [
+              -2.913734,
+              35.170435
+            ],
+            [
+              -2.913619,
+              35.170673
+            ],
+            [
+              -2.913404,
+              35.17096
+            ],
+            [
+              -2.913192,
+              35.171031
+            ],
+            [
+              -2.91294,
+              35.170847
+            ],
+            [
+              -2.91276,
+              35.17087
+            ],
+            [
+              -2.912654,
+              35.170952
+            ],
+            [
+              -2.913285,
+              35.171564
+            ],
+            [
+              -2.914629,
+              35.172818
+            ],
+            [
+              -2.915653,
+              35.173517
+            ],
+            [
+              -2.915397,
+              35.173682
+            ],
+            [
+              -2.915435,
+              35.17373
+            ],
+            [
+              -2.915627,
+              35.173804
+            ],
+            [
+              -2.915816,
+              35.173811
+            ],
+            [
+              -2.916251,
+              35.173703
+            ],
+            [
+              -2.916925,
+              35.173994
+            ],
+            [
+              -2.917147,
+              35.174209
+            ],
+            [
+              -2.917204,
+              35.174477
+            ],
+            [
+              -2.918066,
+              35.175508
+            ],
+            [
+              -2.918033,
+              35.175695
+            ],
+            [
+              -2.917965,
+              35.175844
+            ],
+            [
+              -2.917972,
+              35.175969
+            ],
+            [
+              -2.918159,
+              35.17615
+            ],
+            [
+              -2.918728,
+              35.176525
+            ],
+            [
+              -2.919084,
+              35.176775
+            ],
+            [
+              -2.919297,
+              35.177207
+            ],
+            [
+              -2.920273,
+              35.177897
+            ],
+            [
+              -2.920896,
+              35.178819
+            ],
+            [
+              -2.920824,
+              35.17886
+            ],
+            [
+              -2.921243,
+              35.179469
+            ],
+            [
+              -2.921291,
+              35.179418
+            ],
+            [
+              -2.922388,
+              35.181035
+            ],
+            [
+              -2.922535,
+              35.181086
+            ],
+            [
+              -2.922613,
+              35.181178
+            ],
+            [
+              -2.922381,
+              35.181285
+            ],
+            [
+              -2.922388,
+              35.181375
+            ],
+            [
+              -2.922332,
+              35.181469
+            ],
+            [
+              -2.922523,
+              35.181522
+            ],
+            [
+              -2.922754,
+              35.18141
+            ],
+            [
+              -2.922814,
+              35.181389
+            ],
+            [
+              -2.922851,
+              35.18148
+            ],
+            [
+              -2.922603,
+              35.181629
+            ],
+            [
+              -2.922547,
+              35.181853
+            ],
+            [
+              -2.924331,
+              35.184624
+            ],
+            [
+              -2.924056,
+              35.185128
+            ],
+            [
+              -2.924076,
+              35.185215
+            ],
+            [
+              -2.923924,
+              35.185391
+            ],
+            [
+              -2.923907,
+              35.185434
+            ],
+            [
+              -2.923962,
+              35.185432
+            ],
+            [
+              -2.924151,
+              35.185294
+            ],
+            [
+              -2.924252,
+              35.185296
+            ],
+            [
+              -2.924495,
+              35.185726
+            ],
+            [
+              -2.924461,
+              35.185804
+            ],
+            [
+              -2.92376,
+              35.185951
+            ],
+            [
+              -2.923156,
+              35.185326
+            ],
+            [
+              -2.923103,
+              35.185351
+            ],
+            [
+              -2.923098,
+              35.185321
+            ],
+            [
+              -2.923036,
+              35.185355
+            ],
+            [
+              -2.92304,
+              35.185392
+            ],
+            [
+              -2.923016,
+              35.185409
+            ],
+            [
+              -2.92301,
+              35.185431
+            ],
+            [
+              -2.924681,
+              35.188767
+            ],
+            [
+              -2.923294,
+              35.18926
+            ],
+            [
+              -2.923012,
+              35.188977
+            ],
+            [
+              -2.922297,
+              35.187775
+            ],
+            [
+              -2.922269,
+              35.187755
+            ],
+            [
+              -2.922201,
+              35.187758
+            ],
+            [
+              -2.92218,
+              35.18781
+            ],
+            [
+              -2.922877,
+              35.18903
+            ],
+            [
+              -2.923239,
+              35.189337
+            ],
+            [
+              -2.92358,
+              35.189512
+            ],
+            [
+              -2.924464,
+              35.18972
+            ],
+            [
+              -2.924671,
+              35.190006
+            ],
+            [
+              -2.926198,
+              35.189754
+            ],
+            [
+              -2.927564,
+              35.190028
+            ],
+            [
+              -2.931287,
+              35.191298
+            ],
+            [
+              -2.931287,
+              35.191298
+            ],
+            [
+              -2.931324,
+              35.191201
+            ]
+          ]
+        ]
+      },
+      "id": "corniche"
+    }
+  ],
+  "name": "Nador areas - GeoAssist working dataset",
+  "metadata": {
+    "dataset_status": "working_dataset_not_official_boundary_register",
+    "crs": "OGC:CRS84",
+    "coordinate_order": "longitude_latitude",
+    "feature_count": 13,
+    "geometry_note": "Original geometries and coordinates preserved from the supplied file.",
+    "name_note": "Names normalized using supplied labels and cited local references; uncertain spellings are flagged.",
+    "boundary_note": "Boundary accuracy, administrative status, completeness, and adjacency have not been officially verified.",
+    "missing_parent_boundary": "No city-wide Nador boundary feature was present in the supplied file; none was fabricated."
+  }
+}
