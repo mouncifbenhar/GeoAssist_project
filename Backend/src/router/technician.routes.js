@@ -1,10 +1,14 @@
-import express from "express"
-import AuthMiddleware from "../middlewares/auth.middleware.js"
-import authorizeRole from "../middlewares/authorize.middleware.js"
-import { dashboard } from "../controller/technician.controller.js"
+import express from "express";
+import authMiddleware from "../middlewares/auth.middleware.js";
+import authorizeRole from "../middlewares/authorize.middleware.js";
+import {
+    updatePosition,
+    updateAvailability
+} from "../controller/technician.controller.js";
 
 const router = express.Router();
 
-router.get("/dashboard", AuthMiddleware , authorizeRole("technician"), dashboard)
+router.patch("/me/position", authMiddleware, authorizeRole("technician"), updatePosition);
+router.patch("/me/disponibilite", authMiddleware, authorizeRole("technician"), updateAvailability);
 
-export default router
+export default router;
