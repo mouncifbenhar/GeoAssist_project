@@ -1,70 +1,57 @@
-import bcrypt from "bcrypt"
-import User from "../models/User.js"
-import jwt from "jsonwebtoken"
+import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
+import User from "../models/User.js";
 
 
-
-export const registrUser = async (userData) => {
-    try{
-    const {name , email , password} = userData
-    
-    const hashedPassword = await bcrypt.hash(password,10)
-
-    const newUser = new User({
-        name,
-        email,
-        password: hashedPassword
-    })
-
-    await newUser.save();
-    const userObject = newUser.toObject()
-    delete userObject.password
-    return newUser
-
-    }catch(error){
-     console.log(error.message)
-     throw error
-    }
-    
-}
 export const loginUser = async (email, password) => {
-    const user = await User.findOne({email});
-    if(!user){
-        throw new Error("Invalid email or password")
+    if (typeof email !== "string" || typeof password !== "string") {
+        const error = new Error("Email and password are required");
+        error.statusCode = 400;
+        throw error;
     }
 
-    const isPasswordValid = await bcrypt.compare(password, user.password)
-    if(!isPasswordValid){
-        throw new Error("Invalid email or password")
+    const cleanEmail = email.trim().toLowerCase();
+    if (!cleanEmail || !password) {
+        const error = new Error("Email and password are required");
+        error.statusCode = 400;
+        throw error;
     }
+    const user = await User.findOne({ email: cleanEmail });
+    if (!user) {
+        const error = new Error("Invalid email or password");
+        error.statusCode = 401;
+        throw error;
+    }
+
+    const isPasswordValid = await bcrypt.compare(password, user.password);
+    if (!isPasswordValid) {
+        const error = new Error("Invalid email or password");
+        error.statusCode = 401;
+        throw error;
+    }
+
     const token = jwt.sign(
         {
-            id: user._id,
+            id: user._id.toString(),
             role: user.role
         },
         process.env.JWT_SECRET,
-        {expiresIn:"1h"}
-    )
+        { expiresIn: "24h" }
+    );
 
-    const userObject = user.toObject();
-    delete userObject.password
+    const userData = user.toObject();
+    delete userData.password;
+
     return {
-        user: userObject,
+        user: userData,
         token
-    }
-}
+    };
+};
 
-export const getUser = async (user_id) => {
-    const user = await User.findById(user_id);
-
+export const getUser = async (userId) => {
+    const user = await User.findById(userId).select("-password");
     if (!user) {
         return null;
     }
-
-    const userObject = user.toObject();
-    delete userObject.password;
-
-    return userObject;
+    return user.toObject();
 };
-
-
